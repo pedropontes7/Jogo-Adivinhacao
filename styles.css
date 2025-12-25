@@ -1,0 +1,170 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    border: none;
+    font-family: "Nunito", sans-serif;
+    color: rgb(226, 226, 226);
+    outline: none;
+}
+
+body {
+    background-color: rgb(50, 50, 50);
+    display: inline;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.emphasis {
+    color: rgb(43, 225, 104);
+
+}
+
+section {
+    align-items: center;
+    text-align: center;
+    width: 70%;
+    max-width: 700px;
+    height: 100vh;
+    background-color: rgb(72, 72, 72);
+    border-radius: 10px;
+    margin: 20% auto;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2)
+
+}
+
+.title {
+    background-color: rgb(106, 106, 106);
+    border-radius: 10px 10px 0 0;
+    padding: 20px 50px;
+
+}
+
+h1 {
+    font-size: 60px;
+
+}
+
+p {
+    font-size: 25px;
+
+}
+
+.content {
+    padding: 40px 20px;
+    align-items: center;
+
+}
+
+.explanationAttempts {
+    padding: 15px;
+
+}
+
+.main {
+    font-size: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    box-sizing: border-box;
+    margin-top: 10px;
+    align-items: center;
+
+}
+
+#userAttempts {
+    text-align: center;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    background-color: aliceblue;
+    width: 85%;
+    min-height: 80px;
+    border-radius: 4px;
+    color: #555555; 
+    padding: 10px;
+
+}
+
+#btnResposta {
+    text-align: center;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    background-color: aliceblue;
+    width: 85%;
+    min-height: 80px;
+    border-radius: 4px;
+    color: #060606; 
+    padding: 10px;
+
+}
+
+#btnResposta:empty {
+    display: none;
+}
+
+
+label {
+    margin-top: 10px;
+
+}
+
+input {
+    border-radius: 5px;
+    width: 90%;
+    max-width: 90%;
+    height: 50px;
+    color: #555555;
+
+
+}
+
+input:focus {
+    border: 2px solid #4086f0;
+
+}
+
+
+
+button {
+    width: 70%;
+    max-width: 120px;
+    height: 50px;
+    background-color: #2f749f;
+    color: #ffffff;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 20px;
+    
+}
+
+.tres {
+    color: rgb(43, 225, 104)
+
+}
+
+.duas {
+    color: rgb(225, 210, 43);
+
+
+}
+
+.ultima {
+    color: rgb(242, 78, 45);
+
+}
+
+.btn-restart {
+    background-color: rgb(43, 225, 104);
+    width: 90%;
+    max-width: 200px;
+    height: 60px;
+    border-radius: 5px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}

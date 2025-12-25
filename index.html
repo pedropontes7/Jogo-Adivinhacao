@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo de Adivinhação</title>
+    <link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+    <section>
+       <div class="title">
+            <h1>Jogo de Adivinhação</h1>
+            <p>O nosso <b>Robô</b> escolherá um número entre
+            0 e 100 e você tera que adivinhar.</p>
+        </div>
+        
+        <div class="content">
+            <div class="explanationAttempts">
+                <p> Você terá <b class="emphasis">7 tentativas</b> para acertar 
+                    o número que o nosso Robô escolheu. </p>
+            </div>
+
+            <div class="main">
+                <div id="userAttempts"></div>
+                <label for="numberEntered">Digite aqui seu número:</label>
+                <input type="number" placeholder="  Digite entre 0 e 100" id="numberEntered"></input>
+
+                <button onclick="verifyNumber(), updateAttemptsMessage()" id="btnEnviar">Calcular</button>
+                <div id="btnAtualizar"></div>
+
+                <div id="btnResposta"></div>
+            </div>
+
+
+        </div>
+
+    </section>
+</body>
+    <script src="script.js"></script>
+</html>
